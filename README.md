@@ -28,3 +28,5 @@ exos_docker/
 🟢 Partie 1 — Les bases (Exercices 1 à 5)  
 🟡 Partie 2 — Approfondissement (Exercices 6 à 8)  
 🔴 Partie 3 — Challenges (Exercices 9 et 10)
+
+readme gen par IA
